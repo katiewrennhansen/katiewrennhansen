@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=UA-147973097-1"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "UA-147973097-1");
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Katie Hansen | Kinevo</title>
+    <meta
+      name="description"
+      content="Portfolio website for web developer Katie Hansen"
+    />
+    <meta
+      name="ketwords"
+      content="Developer, Web Developer, Katie, Katie Hansen, Katie Wrenn, Katie Wrenn Hansen, Software Developer, Websites, Front-End Developer, Front End Developer, Full Stack Developer"
+    />
+    <link rel="shortcut icon" type="image/x-icon" href="../images/Logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.7.2/css/all.css"
+      integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Crimson+Text:400,600,700|Arizonia|Oswald:400,500|Source+Sans+3:200,400,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/general.css" />
+    <link rel="stylesheet" href="../assets/project.css" />
+    <link rel="stylesheet" href="../assets/contact.css" />
+  </head>
+  <body class="body">
+    <header>
+      <nav class="nav" id="nav">
+        <a class="logo" id="logo" href="../index.html#home"
+          >Katie<span class="green">Hansen</span></a
+        >
+        <button class="nav-button" aria-label="navigation toggle">
+          <div id="bb-one" class="burger-bar"></div>
+          <div id="bb-two" class="burger-bar"></div>
+          <div id="bb-three" class="burger-bar"></div>
+        </button>
+        <div class="collapse-content" id="navbar">
+          <ul class="ul">
+            <li class="nav-link">
+              <a href="../index.html">Home</a>
+              <div class="nav-divider"></div>
+            </li>
+            <li class="nav-link">
+              <a href="../index.html#about">About</a>
+              <div class="nav-divider"></div>
+            </li>
+            <li class="nav-link">
+              <a href="../index.html#services">Skills</a>
+              <div class="nav-divider"></div>
+            </li>
+            <li class="nav-link">
+              <a href="../index.html#projects">Projects</a>
+              <div class="nav-divider"></div>
+            </li>
+            <li class="nav-link">
+              <a href="../resume.html">Resume</a>
+              <div class="nav-divider"></div>
+            </li>
+            <li class="nav-link">
+              <a href="../index.html#contact">Contact</a>
+              <div class="nav-divider"></div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <section class="home-page single-project" id="home-page">
+        <h1>Kinevo</h1>
+        <div class="underline"></div>
+      </section>
+    </header>
+
+    <main class="project-page" role="main">
+      <div class="single-project-image-container">
+        <img
+          class="single-project-image"
+          src="../images/kinevo.png"
+          alt="Kinevo training readiness app landing page"
+        />
+      </div>
+
+      <div class="project-page__content-wrap">
+        <div class="project-page__content">
+          <div class="project-page__main">
+            <section class="project-page__section">
+              <h2>Overview</h2>
+              <p>
+                Kinevo is a health and training tracker that tells users how
+                hard to train today, and why. Users log their workouts along
+                with the things that affect recovery, such as sleep, alcohol,
+                illness, injuries, and travel. Kinevo turns that history into a
+                daily readiness level (rest, easy, moderate, or go), a suggested
+                session, and a clear list of the reasons behind the advice.
+              </p>
+            </section>
+
+            <section class="project-page__section">
+              <h2>The challenge</h2>
+              <p>
+                Most fitness apps track what you did, but leave you to work out
+                what you should do next. Deciding how hard to train means
+                weighing many things at once: a recent jump in training load, a
+                short night of sleep, a cold, a healing injury, or jet lag after
+                a long flight. The app needed to bring all of that together into
+                advice people could trust. That meant the reasoning had to be
+                transparent, each person had to be compared with their own
+                usual rather than a generic average, and the advice had to stay
+                clearly within training guidance, not medical advice.
+              </p>
+            </section>
+
+            <section class="project-page__section">
+              <h2>How the advice works</h2>
+              <p>
+                At the core is a rules engine written as plain, testable
+                TypeScript. Each factor is compared with the user's own baseline
+                and marked as rest, limiting, or no effect. For example,
+                training load limits readiness when this week's load is well
+                above the previous four weeks, and travel limits it at high
+                altitude or after crossing several time zones. Hard rules always
+                win, so a fever or severe illness means a rest day whatever else
+                the data says. Each threshold is documented with the
+                sport-science reasoning behind it. On top of the rules, an AI
+                model writes the daily advice in plain language. It runs only on
+                the server, its output is validated, and the rules-only result
+                is always there as a fallback.
+              </p>
+            </section>
+
+            <section class="project-page__section">
+              <h2>What I built</h2>
+              <p>
+                I built Kinevo as a full-stack TypeScript app. The Today screen
+                shows a readiness gauge with the headline and reasons, a factors
+                card, a seven-day training-load chart, and banners for active
+                injuries and illnesses that can be marked as healed. A quick
+                morning check-in records sleep, soreness, mood, energy, and
+                stress. Users can log workouts, alcohol, illnesses, injuries,
+                and travel, then review, edit, or delete every entry in their
+                history. The client uses React, React Router, Tailwind CSS,
+                HeroUI, TanStack Query, and React Hook Form. The server runs on
+                Express with Drizzle ORM and a PostgreSQL database hosted on
+                Neon, and Clerk handles sign-in. Shared Zod schemas define every data shape once and
+                validate it on both sides. Every API route requires a signed-in
+                user, is rate limited, and only ever returns that user's data.
+                The project is tested with Vitest and React Testing Library,
+                checked in CI with GitHub Actions, and deployed on Vercel.
+              </p>
+            </section>
+          </div>
+
+          <aside class="project-page__aside">
+            <h3>Project details</h3>
+            <div class="underline-xs"></div>
+
+            <div class="project-page__meta-block">
+              <h4>Client</h4>
+              <p>Personal project</p>
+            </div>
+
+            <div class="project-page__meta-block border">
+              <h4>My role</h4>
+              <p>Design and full-stack development</p>
+            </div>
+
+            <div class="project-page__meta-block border">
+              <h4>Status</h4>
+              <p>Completed · live app available</p>
+            </div>
+
+            <div
+              class="project-page__meta-block project-page__meta-block--pills border"
+            >
+              <h4>Built with</h4>
+              <div class="project-page__tags">
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Tailwind CSS</span>
+                <span>HeroUI</span>
+                <span>TanStack Query</span>
+                <span>Express</span>
+                <span>PostgreSQL</span>
+                <span>Neon</span>
+                <span>Drizzle ORM</span>
+                <span>Clerk</span>
+                <span>Zod</span>
+                <span>Vitest</span>
+                <span>Vercel</span>
+              </div>
+            </div>
+
+            <div class="project-page__aside-actions">
+              <a
+                href="https://health-tracker-steel-iota.vercel.app/"
+                target="_blank"
+                rel="noreferrer"
+                >View live app</a
+              >
+              <a
+                href="https://github.com/katiewrennhansen/health-tracker"
+                target="_blank"
+                rel="noreferrer"
+                >GitHub repo</a
+              >
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <footer class="contact" id="contact">
+        <h2>Contact</h2>
+        <div class="underline"></div>
+        <div class="contact-container">
+          <p>Let's build something together!</p>
+          <p class="email">
+            <a href="mailto:katiewrennhansen@gmail.com"
+              >katiewrennhansen@gmail.com</a
+            >
+          </p>
+          <div class="icons">
+            <a href="mailto:katiewrennhansen@gmail.com"
+              ><i class="fas fa-envelope icon-link"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/katiewrennhansen"
+              rel="noreferrer"
+              target="_blank"
+              aria-label="link to Katie Hansen's LinkedIn"
+              ><i class="fab fa-linkedin icon-link"></i
+            ></a>
+            <a
+              href="https://github.com/katiewrennhansen"
+              rel="noreferrer"
+              target="_blank"
+              aria-label="link to Katie Hansen's GitHub"
+              ><i class="fab fa-github icon-link"></i
+            ></a>
+          </div>
+          <p class="website">www.katiewrennhansen.com</p>
+        </div>
+      </footer>
+    </main>
+
+    <script type="text/javascript" src="../index.js"></script>
+  </body>
+</html>
