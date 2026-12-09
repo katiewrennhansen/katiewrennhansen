@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=UA-147973097-1"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "UA-147973097-1");
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Katie Hansen | Schengen Visa Calculator</title>
+    <meta
+      name="description"
+      content="Portfolio website for web developer Katie Hansen"
+    />
+    <meta
+      name="ketwords"
+      content="Developer, Web Developer, Katie, Katie Hansen, Katie Wrenn, Katie Wrenn Hansen, Software Developer, Websites, Front-End Developer, Front End Developer, Full Stack Developer"
+    />
+    <link rel="shortcut icon" type="image/x-icon" href="../images/Logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.7.2/css/all.css"
+      integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css?family=Crimson+Text:400,600,700|Arizonia|Oswald:400,500|Source+Sans+3:200,400,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../assets/general.css" />
+    <link rel="stylesheet" href="../assets/project.css" />
+    <link rel="stylesheet" href="../assets/contact.css" />
+  </head>
+  <body class="body">
+    <header>
+      <nav class="nav" id="nav">
+        <a class="logo" id="logo" href="../index.html#home"
+          >Katie<span class="green">Hansen</span></a
+        >
+        <button class="nav-button" aria-label="navigation toggle">
+          <div id="bb-one" class="burger-bar"></div>
+          <div id="bb-two" class="burger-bar"></div>
+          <div id="bb-three" class="burger-bar"></div>
+        </button>
+        <div class="collapse-content" id="navbar">
+          <ul class="ul">
+            <li class="nav-link">
+              <a href="../index.html">Home</a>
+              <div class="nav-divider"></div>
+            </li>
+            <li class="nav-link">
+              <a href="../index.html#about">About</a>
+              <div class="nav-divider"></div>
+            </li>
+            <li class="nav-link">
+              <a href="../index.html#services">Skills</a>
+              <div class="nav-divider"></div>
+            </li>
+            <li class="nav-link">
+              <a href="../index.html#projects">Projects</a>
+              <div class="nav-divider"></div>
+            </li>
+            <li class="nav-link">
+              <a href="../resume.html">Resume</a>
+              <div class="nav-divider"></div>
+            </li>
+            <li class="nav-link">
+              <a href="../index.html#contact">Contact</a>
+              <div class="nav-divider"></div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <section class="home-page single-project" id="home-page">
+        <h1>Schengen Visa Calculator</h1>
+        <div class="underline"></div>
+      </section>
+    </header>
+
+    <main class="project-page" role="main">
+      <div class="single-project-image-container">
+        <img
+          class="single-project-image"
+          src="../images/schengen.png"
+          alt="Schengen Visa Calculator landing page"
+        />
+      </div>
+
+      <div class="project-page__content-wrap">
+        <div class="project-page__content">
+          <div class="project-page__main">
+            <section class="project-page__section">
+              <h2>Overview</h2>
+              <p>
+                The Schengen Visa Calculator helps travellers plan their trips
+                around the Schengen Area's 90/180-day rule. Visitors who don't
+                need a visa can spend up to 90 days in the Schengen Area within
+                any rolling 180-day period. I built this tool after my time as a
+                digital nomad in Europe, when I had to keep close track of my
+                visa days. There were plenty of calculators out there, but none
+                of them were very user friendly, so I set out to make a clean,
+                functional tool with a nice UI.
+              </p>
+            </section>
+
+            <section class="project-page__section">
+              <h2>The challenge</h2>
+              <p>
+                The 90/180-day rule is easy to state but hard to track. For any
+                given day you have to count back 180 days, entry and exit days
+                both count, and days drop out of the window gradually as time
+                passes. Getting it wrong can mean fines or an entry ban, so the
+                numbers had to be accurate. At the same time, the tool needed to
+                feel simple: travellers should be able to enter their trips and
+                understand their remaining days at a glance, without reading
+                through the regulations.
+              </p>
+            </section>
+
+            <section class="project-page__section">
+              <h2>Design approach</h2>
+              <p>
+                I kept the interface focused on one task. A clear hero explains
+                what the tool does and leads straight to the calculator, with a
+                map of Europe highlighting the Schengen countries for quick
+                context. A short summary of the rules sits just above the form,
+                so travellers understand how the count works before they start.
+                I used a dark, modern palette with a bright blue accent, which
+                keeps the calculator easy to scan and draws attention to the
+                results.
+              </p>
+            </section>
+
+            <section class="project-page__section">
+              <h2>What I built</h2>
+              <p>
+                The calculator lets travellers enter as many stays as they need,
+                both past trips and ones they're planning. For each stay it
+                shows the length of the trip, how many days have been used in
+                the 180 days up to that trip, and the last day they can stay.
+                Stays can be added, removed, or reset at any time. The
+                calculation follows the method set out in Regulation (EU)
+                2016/399, and everything runs in the browser, so no travel data
+                ever leaves the user's device. I built the app with React and
+                TypeScript using Vite, styled it with Tailwind CSS and HeroUI
+                components, and handled the form with React Hook Form. The date
+                logic is covered by unit tests in Vitest, and the site deploys
+                to GitHub Pages.
+              </p>
+            </section>
+          </div>
+
+          <aside class="project-page__aside">
+            <h3>Project details</h3>
+            <div class="underline-xs"></div>
+
+            <div class="project-page__meta-block">
+              <h4>Client</h4>
+              <p>Personal project</p>
+            </div>
+
+            <div class="project-page__meta-block border">
+              <h4>My role</h4>
+              <p>Design and front-end development</p>
+            </div>
+
+            <div class="project-page__meta-block border">
+              <h4>Status</h4>
+              <p>Completed · live tool available</p>
+            </div>
+
+            <div
+              class="project-page__meta-block project-page__meta-block--pills border"
+            >
+              <h4>Built with</h4>
+              <div class="project-page__tags">
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Vite</span>
+                <span>Tailwind CSS</span>
+                <span>HeroUI</span>
+                <span>React Hook Form</span>
+                <span>Vitest</span>
+              </div>
+            </div>
+
+            <div class="project-page__aside-actions">
+              <a
+                href="https://katiewrennhansen.github.io/schengen-calculator/"
+                target="_blank"
+                rel="noreferrer"
+                >View live tool</a
+              >
+              <a
+                href="https://github.com/katiewrennhansen/schengen-calculator"
+                target="_blank"
+                rel="noreferrer"
+                >GitHub repo</a
+              >
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <footer class="contact" id="contact">
+        <h2>Contact</h2>
+        <div class="underline"></div>
+        <div class="contact-container">
+          <p>Let's build something together!</p>
+          <p class="email">
+            <a href="mailto:katiewrennhansen@gmail.com"
+              >katiewrennhansen@gmail.com</a
+            >
+          </p>
+          <div class="icons">
+            <a href="mailto:katiewrennhansen@gmail.com"
+              ><i class="fas fa-envelope icon-link"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/katiewrennhansen"
+              rel="noreferrer"
+              target="_blank"
+              aria-label="link to Katie Hansen's LinkedIn"
+              ><i class="fab fa-linkedin icon-link"></i
+            ></a>
+            <a
+              href="https://github.com/katiewrennhansen"
+              rel="noreferrer"
+              target="_blank"
+              aria-label="link to Katie Hansen's GitHub"
+              ><i class="fab fa-github icon-link"></i
+            ></a>
+          </div>
+          <p class="website">www.katiewrennhansen.com</p>
+        </div>
+      </footer>
+    </main>
+
+    <script type="text/javascript" src="../index.js"></script>
+  </body>
+</html>
