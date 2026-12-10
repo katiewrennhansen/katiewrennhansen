@@ -1,62 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://katiewrennhansen.com/</loc>
-  <lastmod>2020-01-18T17:28:04+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://katiewrennhansen.com/index.html</loc>
-  <lastmod>2020-01-18T17:28:04+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://katiewrennhansen.com/documents/FSDResume_KatieWrennHansen.pdf</loc>
-  <lastmod>2020-01-18T17:28:04+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://katiewrennhansen.com/projectpages/crm.html</loc>
-  <lastmod>2020-01-18T17:28:04+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://katiewrennhansen.com/projectpages/compostable.html</loc>
-  <lastmod>2020-01-18T17:28:04+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://katiewrennhansen.com/projectpages/devtracks.html</loc>
-  <lastmod>2020-01-18T17:28:04+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://katiewrennhansen.com/projectpages/healthyPlate.html</loc>
-  <lastmod>2020-01-18T17:28:04+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://katiewrennhansen.com/projectpages/otusasio.html</loc>
-  <lastmod>2020-01-18T17:28:04+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://katiewrennhansen.com/projectpages/performanceCoach.html</loc>
-  <lastmod>2020-01-18T17:28:04+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://katiewrennhansen.com/projectpages/quizApp.html</loc>
-  <lastmod>2020-01-18T17:28:04+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://katiewrennhansen.com/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://katiewrennhansen.com/resume.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://katiewrennhansen.com/documents/KatieWrennHansen_Resume_6.10.26.pdf</loc>
+    <lastmod>2026-06-14</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://katiewrennhansen.com/projectpages/kinevo-v2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://katiewrennhansen.com/projectpages/schengen-v2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://katiewrennhansen.com/projectpages/maisonardoise-v2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://katiewrennhansen.com/projectpages/performancecoach-v2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://katiewrennhansen.com/projectpages/usmodernist-v2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://katiewrennhansen.com/projectpages/otusasio-v2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://katiewrennhansen.com/projectpages/energyassistance-v2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://katiewrennhansen.com/projectpages/jakeorndorff-v2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://katiewrennhansen.com/projectpages/hawsphoto-v2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://katiewrennhansen.com/projectpages/vespa-v2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
